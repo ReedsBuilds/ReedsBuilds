@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Morgan 👋
 
-<!--
-**ReedsBuilds/ReedsBuilds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub!
 
-Here are some ideas to get you started:
+I'm currently working toward my first IT role while studying for the CompTIA A+ certification and building hands-on technical projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 Current Goals
+
+- Complete CompTIA A+
+- Build a Windows & Linux home lab
+- Learn Active Directory
+- Learn Docker
+- Grow my GitHub portfolio
+- Land my first IT job
+
+## 🚀 Projects Coming Soon
+
+- CompTIA Study Notes
+- Home Lab Documentation
+- Networking Labs
+- PowerShell Scripts
+- Linux Projects
+
+Thanks for visiting!
