@@ -1,10 +1,10 @@
-# Hi, I'm Morgan 👋
+# Hi, I'm Morgan!
 
 Welcome to my GitHub!
 
 I'm currently working toward my first IT role while studying for the CompTIA A+ certification and building hands-on technical projects.
 
-## 🎯 Current Goals
+## Current Goals
 
 - Complete CompTIA A+
 - Build a Windows & Linux home lab
@@ -13,7 +13,7 @@ I'm currently working toward my first IT role while studying for the CompTIA A+ 
 - Grow my GitHub portfolio
 - Land my first IT job
 
-## 🚀 Projects Coming Soon
+## Projects Coming Soon
 
 - CompTIA Study Notes
 - Home Lab Documentation
